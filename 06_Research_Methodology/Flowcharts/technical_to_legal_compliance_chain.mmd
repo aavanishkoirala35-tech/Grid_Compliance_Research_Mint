@@ -1,0 +1,21 @@
+flowchart TD
+    A["Technical requirement"] --> B["Identify clause and parameter"]
+    B --> C["Identify responsible grid entity"]
+    C --> D{"Clear statutory authority?"}
+    D -->|No| E["Potential legal-authority gap"]
+    D -->|Yes| F["Identify binding regulation or Grid Code"]
+    F --> G{"Binding and applicable to entity?"}
+    G -->|No or unclear| H["Analyse scope and legal status"]
+    G -->|Yes| I["Record enforceable duty"]
+    H --> I
+    I --> J["Identify monitoring authority"]
+    J --> K["Identify measurement / audit method"]
+    K --> L{"Evidence of compliance?"}
+    L -->|Yes| M["Record compliance evidence"]
+    L -->|No| N["Potential non-compliance"]
+    N --> O["Investigation and evidence assessment"]
+    O --> P["Competent legal decision-maker"]
+    P --> Q["Corrective action / sanction / appeal"]
+    E --> R["Comparative gap analysis"]
+    M --> R
+    Q --> R

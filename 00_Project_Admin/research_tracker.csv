@@ -1,0 +1,4 @@
+﻿Task_ID,Workstream,Task,Jurisdiction,Status,Priority,Source_or_Output,Notes
+A001,Legal sources,Collect current primary electricity legislation,All,Not started,High,,
+A002,Technical standards,Extract frequency and voltage requirements,All,Not started,High,,
+A003,Enforcement,Locate published enforcement decisions,All,Not started,High,,

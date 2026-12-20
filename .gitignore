@@ -1,0 +1,12 @@
+# Temporary and office lock files
+~$*
+*.tmp
+*.bak
+*.swp
+.Trash-*
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+# Keep research source files under version control only if permitted.
