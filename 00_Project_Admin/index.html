@@ -29,7 +29,10 @@
         <p class="eyebrow">Nepal · India · European Union</p>
         <h1 id="page-title">Research overview</h1>
       </div>
-      <button id="export-button" class="secondary-button">Export backup</button>
+      <div class="topbar-actions">
+        <button id="export-button" class="secondary-button">Export backup</button>
+        <button id="account-button" class="account-button" type="button">Sign up</button>
+      </div>
     </header>
 
     <section id="overview-view" class="view active" aria-labelledby="page-title">
@@ -143,6 +146,28 @@
         <label>Jurisdiction<select name="jurisdiction"><option>All</option><option>Nepal</option><option>India</option><option>European Union</option></select></label>
       </div>
       <div class="dialog-actions"><button value="cancel" class="secondary-button">Cancel</button><button id="save-update" value="default" class="primary-button">Record update</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="auth-dialog" class="auth-dialog">
+    <div class="auth-tabs" role="tablist" aria-label="Account options">
+      <button type="button" class="auth-tab active" data-auth-mode="signup">Sign up</button>
+      <button type="button" class="auth-tab" data-auth-mode="login">Log in</button>
+    </div>
+    <form id="signup-form" class="auth-form">
+      <h2>Create your workspace profile</h2>
+      <p class="auth-description">Every task, source, and update will record your name.</p>
+      <label>Full name<input name="name" autocomplete="name" required></label>
+      <label>Email<input name="email" type="email" autocomplete="email" required></label>
+      <label>Password<input name="password" type="password" autocomplete="new-password" minlength="6" required></label>
+      <button class="primary-button" type="submit">Create profile</button>
+    </form>
+    <form id="login-form" class="auth-form" hidden>
+      <h2>Log in to your profile</h2>
+      <p class="auth-description">This is a browser-local account; your data stays in this dashboard.</p>
+      <label>Email<input name="email" type="email" autocomplete="email" required></label>
+      <label>Password<input name="password" type="password" autocomplete="current-password" required></label>
+      <button class="primary-button" type="submit">Log in</button>
     </form>
   </dialog>
 

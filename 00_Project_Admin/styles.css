@@ -44,6 +44,9 @@ nav { display: grid; gap: 6px; }
 
 main { min-width: 0; padding: 28px 36px 48px; }
 .topbar { display: flex; align-items: center; justify-content: space-between; margin-bottom: 22px; }
+.topbar-actions { display: flex; align-items: center; gap: 8px; }
+.account-button { border: 1px solid #dce2ea; border-radius: 999px; background: white; color: var(--ink); padding: 9px 13px; cursor: pointer; font-weight: 700; }
+.account-button.logged-in { border-color: #b9c9ee; color: var(--blue); }
 .eyebrow { margin: 0 0 4px; color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .08em; }
 h1 { margin: 0; font-size: 27px; }
 h2, h3 { margin-top: 0; }
@@ -88,6 +91,7 @@ h2, h3 { margin-top: 0; }
 .timeline-item strong { display: block; }
 .timeline-item p { margin: 3px 0; }
 .timeline-item time { color: var(--muted); font-size: 12px; }
+.timeline-item .author { color: var(--muted); display: block; margin-top: 4px; font-size: 12px; }
 
 .toolbar { display: flex; gap: 10px; margin-bottom: 14px; }
 .toolbar input, .toolbar select, form input, form select, form textarea {
@@ -121,6 +125,11 @@ form { display: grid; gap: 12px; }
 form label { display: grid; gap: 6px; color: var(--muted); font-size: 12px; font-weight: 700; }
 .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .dialog-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 6px; }
+.auth-dialog { width: min(440px, calc(100vw - 32px)); }
+.auth-tabs { display: grid; grid-template-columns: 1fr 1fr; margin: -22px -22px 18px; border-bottom: 1px solid var(--line); }
+.auth-tab { border: 0; border-bottom: 2px solid transparent; background: white; padding: 14px; color: var(--muted); cursor: pointer; font-weight: 700; }
+.auth-tab.active { border-bottom-color: var(--blue); color: var(--blue); }
+.auth-description { margin: -4px 0 4px; color: var(--muted); }
 #toast { position: fixed; right: 24px; bottom: 24px; transform: translateY(100px); background: var(--navy); color: white; border-radius: 8px; padding: 12px 16px; opacity: 0; transition: .25s; }
 #toast.visible { transform: translateY(0); opacity: 1; }
 
